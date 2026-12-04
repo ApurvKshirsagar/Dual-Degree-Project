@@ -1,0 +1,7 @@
+numpy>=1.24
+matplotlib>=3.7
+jupyter
+ipykernel
+nbformat
+nbclient
+torch  # only for 01_initial_relu_experiments

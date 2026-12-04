@@ -1,4 +1,21 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+# Jupyter
 .ipynb_checkpoints/
+# Intermediate results of the report notebooks (regenerate with the notebooks)
+02_relu_feature_learning/results/*
+!02_relu_feature_learning/results/.gitkeep
+# Generated figures and data (regenerate with the code)
+02_relu_feature_learning/figures/
+03_measured_training_trajectory/results/
+03_measured_training_trajectory/results_notebook/
+03_measured_training_trajectory/figures/
+# Run logs
+03_measured_training_trajectory/logs/*
+!03_measured_training_trajectory/logs/.gitkeep
+# OS / editor
+.DS_Store
+.vscode/
